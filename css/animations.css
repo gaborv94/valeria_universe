@@ -1,0 +1,74 @@
+/* ==========================================================================
+   animations.css — Movimiento. Todo se desactiva con prefers-reduced-motion.
+   ========================================================================== */
+
+/* ---------- Preloader ---------- */
+.preloader__star { animation: starPulse 1.4s ease-in-out infinite; }
+.preloader__heart { animation: heartBeat 1.1s ease-in-out infinite; }
+.preloader__text { animation: textGlow 1.6s ease-in-out infinite; }
+@keyframes starPulse { 0%, 100% { transform: scale(.85) rotate(0); } 50% { transform: scale(1.1) rotate(45deg); } }
+@keyframes heartBeat { 0%, 100% { transform: translate(2.6rem, -2.6rem) scale(1); } 50% { transform: translate(2.6rem, -2.6rem) scale(1.35); } }
+@keyframes textGlow { 0%, 100% { opacity: .65; } 50% { opacity: 1; } }
+
+/* ---------- Hero: la escena de entrada (único momento orquestado) ---------- */
+.hero { animation: heroDrift 30s ease-in-out infinite alternate; }
+.hero.is-paused { animation-play-state: paused; }
+@keyframes heroDrift { from { background-position: 0% 0%, 100% 100%, 0 0; } to { background-position: 100% 30%, 0% 60%, 0 0; } }
+
+html.js .hero__name-back, html.js .hero__name-front { clip-path: inset(0 0 100% 0); }
+html.js .hero__arch { clip-path: inset(100% 0 0 0 round 999px 999px 1.5rem 1.5rem); }
+html.js .hero__copy > * { opacity: 0; transform: translateY(18px); }
+html.js .hero .deco { opacity: 0; }
+
+html.js.is-ready .hero__name-back, html.js.is-ready .hero__name-front { animation: nameIn 1.1s var(--ease) .15s forwards; }
+html.js.is-ready .hero__arch { animation: archIn 1.2s var(--ease) .4s forwards; }
+html.js.is-ready .hero__copy > * { animation: copyIn .8s var(--ease) forwards; }
+html.js.is-ready .hero__copy > *:nth-child(1) { animation-delay: .9s; }
+html.js.is-ready .hero__copy > *:nth-child(2) { animation-delay: 1s; }
+html.js.is-ready .hero__copy > *:nth-child(3) { animation-delay: 1.1s; }
+html.js.is-ready .hero__copy > *:nth-child(4) { animation-delay: 1.2s; }
+html.js.is-ready .hero .deco { animation: decoIn .8s var(--ease) 1.3s forwards, float 6s ease-in-out 2.1s infinite; }
+@keyframes nameIn { to { clip-path: inset(-10% -5% -10% -5%); } }
+@keyframes archIn { to { clip-path: inset(0 0 0 0 round 999px 999px 1.5rem 1.5rem); } }
+@keyframes copyIn { to { opacity: 1; transform: none; } }
+@keyframes decoIn { to { opacity: 1; } }
+
+/* ---------- Elementos flotantes ---------- */
+@keyframes float { 0%, 100% { translate: 0 0; rotate: 0deg; } 50% { translate: 0 -10px; rotate: 8deg; } }
+.deco--star, .deco--sakura, .deco--ribbon { animation: float 7s ease-in-out infinite; }
+.deco--heart { animation: float 5.5s ease-in-out -2s infinite; }
+.deco--moon { animation: float 9s ease-in-out -4s infinite; }
+@keyframes scrollDot { 0% { transform: translateY(0); opacity: 1; } 80% { transform: translateY(14px); opacity: 0; } 100% { opacity: 0; } }
+
+/* Destello que recorre el nombre de la marca */
+.nav__brand-star { animation: spinSlow 10s linear infinite; }
+@keyframes spinSlow { to { transform: rotate(360deg); } }
+
+/* ---------- Revelado al hacer scroll (sutil, solo en lo importante) ---------- */
+html.js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
+html.js .reveal.is-in { opacity: 1; transform: none; }
+html.js .about__photo.reveal { transform: none; }
+html.js .about__frame { clip-path: circle(0% at 50% 50%); transition: clip-path 1.4s var(--ease); }
+html.js .about__photo.is-in .about__frame { clip-path: circle(80% at 50% 50%); }
+html.js .piece, html.js .polaroid, html.js .shot, html.js .soc { }
+html.js [data-reveal-item] { opacity: 0; transform: translateY(26px) scale(.98); transition: opacity .8s var(--ease), transform .8s var(--ease); }
+html.js [data-reveal-item].is-in { opacity: 1; transform: none; }
+html.js .polaroid[data-reveal-item] { transform: translateY(26px) rotate(var(--rot, 0deg)); }
+html.js .polaroid[data-reveal-item].is-in { transform: rotate(var(--rot, 0deg)); }
+html.js .polaroid[data-reveal-item].is-in:hover { transform: rotate(0deg) scale(1.04) translateY(-4px); }
+
+/* ---------- Galería y visor ---------- */
+@keyframes pieceIn { from { opacity: 0; transform: scale(.94) translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes lbIn { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: none; } }
+
+/* ---------- Respeto a las preferencias de movimiento ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
+  html.js .hero__name-back, html.js .hero__name-front { clip-path: none; }
+  html.js .hero__arch { clip-path: none; }
+  html.js .hero__copy > *, html.js .hero .deco, html.js .reveal, html.js [data-reveal-item] { opacity: 1; transform: none; }
+  html.js .polaroid[data-reveal-item] { transform: rotate(var(--rot, 0deg)); }
+  html.js .about__frame { clip-path: none; }
+  .shot__frame img { transform: none; }
+}
