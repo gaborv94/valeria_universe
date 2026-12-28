@@ -82,8 +82,8 @@ window.SITE_CONFIG = {
   sesiones: [
     { src: "assets/images/ella_4.webp", orientacion: "vertical",   titulo: "Sesión por nombrar", nota: "Vestuario, maquillaje y luz pensados juntos.", alt: "Ilustración provisional de sesión fotográfica vertical", provisional: true },
     { src: "assets/images/ella_2.webp", orientacion: "horizontal", titulo: "Sesión por nombrar", nota: "Un escenario completo alrededor del personaje.", alt: "Ilustración provisional de sesión fotográfica horizontal", provisional: true },
-    { src: "assets/images/ella_6.jpg", orientacion: "vertical",   titulo: "Sesión por nombrar", nota: "Detalles que se ven mejor de cerca.", alt: "Ilustración provisional de sesión fotográfica vertical", provisional: true },
-    { src: "assets/images/ella_3.jpg", orientacion: "horizontal", titulo: "Sesión por nombrar", nota: "Cine, anime y fantasía en un mismo cuadro.", alt: "Ilustración provisional de sesión fotográfica horizontal", provisional: true }
+    { src: "assets/images/ella_7.jpg.jpeg", orientacion: "vertical",   titulo: "Casual en la noche", nota: "Detalles que se ven mejor de cerca.", alt: "Ilustración fotográfica de Valeria Díaz", provisional: false },
+    { src: "assets/images/ella_11.jpg.jpeg", orientacion: "horizontal", titulo: "Sesión por nombrar", nota: "Cine, anime y fantasía en un mismo cuadro.", alt: "Ilustración provisional de sesión fotográfica horizontal", provisional: true }
   ],
 
   /* ---------- Scrapbook: DETRÁS DE LA FANTASÍA ----------
