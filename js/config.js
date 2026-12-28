@@ -61,20 +61,20 @@ window.SITE_CONFIG = {
     { src: "assets/images/cosplay_1-2.jpg", size: "wide",  ratio: "4 / 3", categoria: "videojuegos", personaje: "Amo", obra: "Gachiakuta", desc: "", alt: "Ilustración provisional de un cosplay de videojuegos", provisional: false },
     { src: "assets/images/cosplay_2-1.jpg", size: "tall",  ratio: "2 / 3", categoria: "fantasy",     personaje: "kay", obra: "Arknights", desc: "", alt: "Ilustración provisional de un cosplay fantasy", provisional: false },
     { src: "assets/images/cosplay_2-2.jpg", size: "small", ratio: "1 / 1", categoria: "anime",       personaje: "kay", obra: "Arknights", desc: "", alt: "Ilustración provisional de un cosplay de anime", provisional: false },
-    { src: "assets/images/cosplay_1-1.jpg", size: "tall",  ratio: "3 / 4", categoria: "videojuegos", personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay de videojuegos", provisional: true },
-    { src: "assets/images/ella_3.jpg", size: "wide",  ratio: "14 / 9", categoria: "otros",    personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay fantasy", provisional: true },
-    { src: "assets/images/demo/p07.svg", size: "small", ratio: "3 / 4", categoria: "otros",       personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay", provisional: true },
-    { src: "assets/images/ella_1.webp", size: "tall",  ratio: "2 / 3", categoria: "otros",       personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay de anime", provisional: true },
-    { src: "assets/images/cosplay_3-1.jpg", size: "small", ratio: "1 / 1", categoria: "videojuegos", personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay de videojuegos", provisional: true },
-    { src: "assets/images/cosplay_3-2.jpg", size: "big",   ratio: "3 / 4", categoria: "fantasy",     personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay fantasy", provisional: true },
-    { src: "assets/images/cosplay_3-3.jpg", size: "wide",  ratio: "4 / 3", categoria: "otros",       personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay", provisional: true },
-    { src: "assets/images/demo/p12.svg", size: "small", ratio: "3 / 4", categoria: "anime",       personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay de anime", provisional: true }
+    { src: "assets/images/ella_3.jpg.jpeg", size: "tall",  ratio: "3 / 4", categoria: "otros", personaje: "Valeria", obra: "", desc: "", alt: "Ilustración fotográfica de Valeria Díaz", provisional: false },
+    { src: "assets/images/ella_3.jpg", size: "wide",  ratio: "14 / 9", categoria: "otros",    personaje: "Valeria", obra: "", desc: "", alt: "Ilustración fotográfica de Valeria Díaz", provisional: false },
+    { src: "assets/images/cosplay_3-1.jpg.jpeg", size: "small", ratio: "3 / 4", categoria: "fantasy",       personaje: "Santa Claus", obra: "", desc: "", alt: "Ilustración de un cosplay santa claus femenino", provisional: false },
+    { src: "assets/images/ella_1.webp", size: "tall",  ratio: "2 / 3", categoria: "otros",       personaje: "Valeria", obra: "", desc: "", alt: "Ilustración fotográfica de Valeria Díaz", provisional: false },
+    { src: "assets/images/cosplay_3-1.jpg.jpeg", size: "small", ratio: "1 / 1", categoria: "fantasy", personaje: "Santa Claus", obra: "", desc: "", alt: "Ilustración de un cosplay santa claus femenino", provisional: false },
+    { src: "assets/images/cosplay_3-2.jpg.jpeg", size: "big",   ratio: "3 / 4", categoria: "fantasy",     personaje: "Santa Claus", obra: "", desc: "", alt: "Ilustración de un cosplay santa claus femenino", provisional: false },
+    { src: "assets/images/cosplay_3-3.jpg.jpeg", size: "wide",  ratio: "4 / 3", categoria: "fantasy",       personaje: "Santa Claus", obra: "", desc: "", alt: "Ilustración de un cosplay santa claus femenino", provisional: false },
+    { src: "assets/images/ella_7.jpg.jpeg", size: "small", ratio: "3 / 4", categoria: "otros",       personaje: "Valeria", obra: "", desc: "", alt: "Ilustración fotográfica de Valeria Díaz", provisional: false }
   ],
 
   /* ---------- Fotografías de portada y retrato ---------- */
   imagenes: {
-    hero:  { src: "assets/images/ella_4.webp",  alt: "Ilustración provisional para la portada", provisional: true },
-    about: { src: "assets/images/ella_6.jpg", alt: "Ilustración provisional para el retrato", provisional: true }
+    hero:  { src: "assets/images/cosplay_3-1.jpg.jpeg",  alt: "disfraz de mamanuela", provisional: false },
+    about: { src: "assets/images/ella_6.jpg", alt: "Ilustración provisional para el retrato", provisional: false }
   },
 
   /* ---------- Sesiones: MOMENTOS MÁGICOS ----------
