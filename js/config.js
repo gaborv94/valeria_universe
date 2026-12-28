@@ -65,9 +65,9 @@ window.SITE_CONFIG = {
     { src: "assets/images/ella_3.jpg", size: "wide",  ratio: "14 / 9", categoria: "otros",    personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay fantasy", provisional: true },
     { src: "assets/images/demo/p07.svg", size: "small", ratio: "3 / 4", categoria: "otros",       personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay", provisional: true },
     { src: "assets/images/ella_1.webp", size: "tall",  ratio: "2 / 3", categoria: "otros",       personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay de anime", provisional: true },
-    { src: "assets/images/demo/p09.svg", size: "small", ratio: "1 / 1", categoria: "videojuegos", personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay de videojuegos", provisional: true },
-    { src: "assets/images/demo/p10.svg", size: "big",   ratio: "3 / 4", categoria: "fantasy",     personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay fantasy", provisional: true },
-    { src: "assets/images/demo/p11.svg", size: "wide",  ratio: "4 / 3", categoria: "otros",       personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay", provisional: true },
+    { src: "assets/images/cosplay_3-1.jpg", size: "small", ratio: "1 / 1", categoria: "videojuegos", personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay de videojuegos", provisional: true },
+    { src: "assets/images/cosplay_3-2.jpg", size: "big",   ratio: "3 / 4", categoria: "fantasy",     personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay fantasy", provisional: true },
+    { src: "assets/images/cosplay_3-3.jpg", size: "wide",  ratio: "4 / 3", categoria: "otros",       personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay", provisional: true },
     { src: "assets/images/demo/p12.svg", size: "small", ratio: "3 / 4", categoria: "anime",       personaje: "Personaje por confirmar", obra: "", desc: "", alt: "Ilustración provisional de un cosplay de anime", provisional: true }
   ],
 
