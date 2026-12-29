@@ -62,7 +62,7 @@ window.SITE_CONFIG = {
     { src: "assets/images/cosplay_2-1.jpg", size: "tall",  ratio: "2 / 3", categoria: "videojuegos", personaje: "kay", obra: "Arknights", desc: "", alt: "Ilustración del cosplay del videojuego Arknights: Endfield.", provisional: false },
     { src: "assets/images/cosplay_2-2.jpg", size: "small", ratio: "1 / 1", categoria: "videojuegos", personaje: "kay", obra: "Arknights", desc: "", alt: "Ilustración del cosplay del videojuego Arknights: Endfield.", provisional: false },
     { src: "assets/images/ella_8.jpg.jpeg", size: "tall",  ratio: "3 / 4", categoria: "otros", personaje: "Valeria", obra: "", desc: "", alt: "Ilustración fotográfica de Valeria Díaz", provisional: false },
-    { src: "assets/images/ella_3.jpg", size: "wide",  ratio: "14 / 9", categoria: "otros", personaje: "Valeria", obra: "", desc: "", alt: "Ilustración fotográfica de Valeria Díaz", provisional: false },
+    { src: "assets/images/ella_12.jpg", size: "wide",  ratio: "14 / 9", categoria: "otros", personaje: "Valeria", obra: "", desc: "", alt: "Ilustración fotográfica de Valeria Díaz", provisional: false },
     { src: "assets/images/cosplay_3-1.jpg.jpeg", size: "small", ratio: "3 / 4", categoria: "fantasy", personaje: "Santa Claus", obra: "", desc: "", alt: "Ilustración de un cosplay santa claus femenino", provisional: false },
     { src: "assets/images/ella_1.webp", size: "tall",  ratio: "2 / 3", categoria: "otros", personaje: "Valeria", obra: "", desc: "", alt: "Ilustración fotográfica de Valeria Díaz", provisional: false },
     { src: "assets/images/cosplay_3-1.jpg.jpeg", size: "small", ratio: "1 / 1", categoria: "fantasy", personaje: "Santa Claus", obra: "", desc: "", alt: "Ilustración de un cosplay santa claus femenino", provisional: false },
