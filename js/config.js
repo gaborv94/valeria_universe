@@ -6,7 +6,7 @@
 window.SITE_CONFIG = {
   /* ---------- Identidad ---------- */
   nombre: "Valeria Díaz",
-  rol: "Cosplayer & Content Creator",
+  rol: "Cosplayer & Creadora de Contenido",
   frasePrincipal: "Un mundo de fantasía, personajes y magia por descubrir.",
   descripcion:
     "Cosplay, fotografía y mucha imaginación. Aquí vive cada personaje que he llevado a la vida.",
