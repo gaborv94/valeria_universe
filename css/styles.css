@@ -303,7 +303,7 @@ html.js .preloader {
 
 /* ---------- 9. SESIONES ---------- */
 .shoots { padding: clamp(5rem, 12vw, 10rem) var(--pad); background: var(--blanco-calido); overflow: hidden; }
-.shoots__lede { max-width: 26rem; margin: 1.4rem 0 3.5rem auto; color: var(--morado); }
+.shoots__lede { max-width: 26rem; margin: 2.4rem 0 3.5rem; color: var(--morado); }
 .shoots__spreads { display: grid; grid-template-columns: 1fr; gap: 3rem; }
 .shot { position: relative; margin: 0; min-width: 0; }
 .shot__btn { display: block; width: 100%; padding: 0; border: 0; background: none; text-align: left; }
