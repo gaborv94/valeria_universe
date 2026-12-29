@@ -57,10 +57,10 @@ window.SITE_CONFIG = {
      obra      → obra de origen, SOLO cuando esté confirmada
      provisional: true → muestra la etiqueta "provisional"; ponlo en false con fotos reales */
   personajes: [
-    { src: "assets/images/cosplay_1-1.jpg", size: "big",   ratio: "3 / 4", categoria: "anime",       personaje: "Amo", obra: "Gachiakuta", desc: "Espacio para la descripción de este cosplay.", alt: "Ilustración provisional de un cosplay de anime", provisional: false },
-    { src: "assets/images/cosplay_1-2.jpg", size: "wide",  ratio: "4 / 3", categoria: "videojuegos", personaje: "Amo", obra: "Gachiakuta", desc: "", alt: "Ilustración provisional de un cosplay de videojuegos", provisional: false },
-    { src: "assets/images/cosplay_2-1.jpg", size: "tall",  ratio: "2 / 3", categoria: "fantasy",     personaje: "kay", obra: "Arknights", desc: "", alt: "Ilustración provisional de un cosplay fantasy", provisional: false },
-    { src: "assets/images/cosplay_2-2.jpg", size: "small", ratio: "1 / 1", categoria: "anime",       personaje: "kay", obra: "Arknights", desc: "", alt: "Ilustración provisional de un cosplay de anime", provisional: false },
+    { src: "assets/images/cosplay_1-1.jpg", size: "big",   ratio: "3 / 4", categoria: "anime",       personaje: "Amo", obra: "Gachiakuta", desc: "Espacio para la descripción de este cosplay.", alt: "Ilustración de un cosplay del anime Gachiakuta", provisional: false },
+    { src: "assets/images/cosplay_1-2.jpg", size: "wide",  ratio: "4 / 3", categoria: "anime", personaje: "Amo", obra: "Gachiakuta", desc: "", alt: "Ilustración de un cosplay del anime Gachiakuta", provisional: false },
+    { src: "assets/images/cosplay_2-1.jpg", size: "tall",  ratio: "2 / 3", categoria: "videojuegos",     personaje: "kay", obra: "Arknights", desc: "", alt: "Ilustración del cosplay del videojuego Arknights: Endfield.", provisional: false },
+    { src: "assets/images/cosplay_2-2.jpg", size: "small", ratio: "1 / 1", categoria: "videojuegos",       personaje: "kay", obra: "Arknights", desc: "", alt: "Ilustración del cosplay del videojuego Arknights: Endfield.", provisional: false },
     { src: "assets/images/ella_8.jpg.jpeg", size: "tall",  ratio: "3 / 4", categoria: "otros", personaje: "Valeria", obra: "", desc: "", alt: "Ilustración fotográfica de Valeria Díaz", provisional: false },
     { src: "assets/images/ella_3.jpg", size: "wide",  ratio: "14 / 9", categoria: "otros",    personaje: "Valeria", obra: "", desc: "", alt: "Ilustración fotográfica de Valeria Díaz", provisional: false },
     { src: "assets/images/cosplay_3-1.jpg.jpeg", size: "small", ratio: "3 / 4", categoria: "fantasy",       personaje: "Santa Claus", obra: "", desc: "", alt: "Ilustración de un cosplay santa claus femenino", provisional: false },
@@ -74,16 +74,16 @@ window.SITE_CONFIG = {
   /* ---------- Fotografías de portada y retrato ---------- */
   imagenes: {
     hero:  { src: "assets/images/cosplay_3-1.jpg.jpeg",  alt: "disfraz de mamanuela", provisional: false },
-    about: { src: "assets/images/ella_6.jpg", alt: "Ilustración provisional para el retrato", provisional: false }
+    about: { src: "assets/images/ella_6.jpg", alt: "Ilustración de valeria díaz con ropa casual informal", provisional: false }
   },
 
   /* ---------- Sesiones: MOMENTOS MÁGICOS ----------
      orientacion: "vertical" | "horizontal" */
   sesiones: [
-    { src: "assets/images/ella_4.webp", orientacion: "vertical",   titulo: "Sesión por nombrar", nota: "Vestuario, maquillaje y luz pensados juntos.", alt: "Ilustración provisional de sesión fotográfica vertical", provisional: true },
-    { src: "assets/images/ella_2.webp", orientacion: "horizontal", titulo: "Sesión por nombrar", nota: "Un escenario completo alrededor del personaje.", alt: "Ilustración provisional de sesión fotográfica horizontal", provisional: true },
-    { src: "assets/images/ella_7.jpg.jpeg", orientacion: "vertical",   titulo: "Casual en la noche", nota: "Detalles que se ven mejor de cerca.", alt: "Ilustración fotográfica de Valeria Díaz", provisional: false },
-    { src: "assets/images/ella_11.jpg.jpeg", orientacion: "horizontal", titulo: "Sesión por nombrar", nota: "Cine, anime y fantasía en un mismo cuadro.", alt: "Ilustración provisional de sesión fotográfica horizontal", provisional: true }
+    { src: "assets/images/ella_4.webp", orientacion: "vertical",   titulo: "En mi Habitación", nota: "Seriedad y tranquilidad, un solo momento.", alt: "Ilustración fotográfica de Valeria Díaz con ropa casual en su habitación", provisional: false },
+    { src: "assets/images/ella_2.webp", orientacion: "horizontal", titulo: "En el espejo", nota: "Un escenario aleatorio de mi día a día.", alt: "Ilustración fotográfica de Valeria Díaz con ropa casual en un baño", provisional: false },
+    { src: "assets/images/ella_7.jpg.jpeg", orientacion: "vertical",   titulo: "Casual en la noche", nota: "Detalles que se ven mejor de cerca.", alt: "Ilustración fotográfica de Valeria Díaz con vestido casual", provisional: false },
+    { src: "assets/images/ella_11.jpg.jpeg", orientacion: "horizontal", titulo: "Día de playa", nota: "Alegria, distracción y felicidad en un mismo cuadro.", alt: "Ilustración fotográfica de Valeria Díaz con bikini en la playa", provisional: false }
   ],
 
   /* ---------- Scrapbook: DETRÁS DE LA FANTASÍA ----------
